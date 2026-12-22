@@ -1,6 +1,6 @@
 {
-  "minVersionCode": 3,
+  "minVersionCode": 0,
   "killSwitch": false,
-  "message": "当前版本过低，请更新到最新版本",
-  "downloadUrl": "https://github.com/muzili26/guangdian-releases/releases/latest"
+  "message": "",
+  "downloadUrl": ""
 }
