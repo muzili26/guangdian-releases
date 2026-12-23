@@ -1,10 +1,10 @@
 {
   "minVersionCode": 5,
   "killSwitch": false,
-  "message": "发现新版本，请更新后继续使用",
+  "message": "光点音乐 0.2.1 已更新，请下载新版本继续使用",
   "downloadUrl": "https://github.com/muzili26/guangdian-releases/releases/download/v0.2.1/guangdian-0.2.1-arm64.apk",
   "mirrorDownloadUrl": "https://gh-proxy.com/https://github.com/muzili26/guangdian-releases/releases/download/v0.2.1/guangdian-0.2.1-arm64.apk",
-  "latestVersionCode": 7,
-  "latestVersionName": "0.2.2-test",
+  "latestVersionCode": 6,
+  "latestVersionName": "0.2.1",
   "changelog": "### 播放与音源\n- 修复网易云账号音源 403、过期直链缓存问题；账号直链不落盘缓存。\n- 「最高」音质支持超清母带 / 高清臻音 / Hi-Res / 无损并准确标注。\n- 修复账号歌单播放被插件缓存、网盘优先或慢源标记抢占的问题。\n- 修复解析对冲预算耗尽导致主线程卡死；修复歌单内播放封面/歌词不刷新。\n\n### 歌单\n- 手动导入歌单与网易云账号歌单分开显示，未登录隐藏网易云分类。\n- 导入歌单和网易云账号歌单优先显示平台原封面。\n- 网易云账号歌单摘要管理与详情按页加载。\n- 正在播放歌曲所在歌单封面右上角显示绿色圆点。\n\n### 歌词\n- 支持网易云 YRC 逐字歌词与逐字翻译，无逐字数据回退逐行歌词。\n- 修复进度回退/循环重播后歌词不跟随。\n- 字号 18–44 sp、字重 100–900 连续滑条；去掉发光效果。\n\n### 界面与交互\n- 账号页新增「收藏同步到网易云」开关，默认关闭。\n- 音质设置合并为播放/移动网络/下载音质，移动网络默认 320k。\n- 设置页新增「歌词」分类并保留返回滚动位置。\n- 修复子页面返回键直接退出应用；只有四个主 Tab 根页面返回退出。\n- 播放器头部/底部支持下滑收起；私人 FM 卡片与多处图标尺寸优化。\n- 强制更新页展示更新日志；关于页新增手动「检查更新」与更新日志弹窗。\n- 下载提供 GitHub 与加速镜像两个按钮；新增 jsDelivr 策略镜像源。"
 }
