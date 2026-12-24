@@ -1,7 +1,7 @@
 {
-    "minVersionCode":  5,
+    "minVersionCode":  7,
     "killSwitch":  false,
-    "message":  "光点音乐 0.2.2 已发布，请下载新版本继续使用",
+    "message":  "光点音乐 0.2.2 已发布，请更新后继续使用",
     "downloadUrl":  "https://github.com/muzili26/guangdian-releases/releases/download/v0.2.2/guangdian-0.2.2-arm64.apk",
     "mirrorDownloadUrl":  "https://gh-proxy.com/https://github.com/muzili26/guangdian-releases/releases/download/v0.2.2/guangdian-0.2.2-arm64.apk",
     "latestVersionCode":  7,
