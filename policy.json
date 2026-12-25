@@ -1,10 +1,10 @@
 {
-    "minVersionCode":  7,
-    "killSwitch":  false,
-    "message":  "光点音乐 0.2.2 已发布，请更新后继续使用",
-    "downloadUrl":  "https://github.com/muzili26/guangdian-releases/releases/download/v0.2.2/guangdian-0.2.2-arm64.apk",
-    "mirrorDownloadUrl":  "https://gh-proxy.com/https://github.com/muzili26/guangdian-releases/releases/download/v0.2.2/guangdian-0.2.2-arm64.apk",
-    "latestVersionCode":  7,
-    "latestVersionName":  "0.2.2",
-    "changelog":  "### 播放与音质\n- 新增创意播放器：磁带机风格独立播放页，双转盘、点阵均衡器、音量/进度大旋钮，支持浅色/暗色配色与屏幕常亮。\n- 普通播放器底部新增实时频谱（46×8 点阵），可在「外观与播放」关闭；无实时音频时保持空白。\n- 新增原生 PCM 实时频谱采集与离线兜底；频谱采集合并到后台线程，环形缓冲取代大数组搬移，进度独立更新减少整页重组。\n- 创意播放器音质升级为统一徽标 + 采样率、位深、码率、声道数（有则显示）；歌名、歌手、音质与封面垂直居中，长文字循环滚动并两侧渐隐。\n- 统一音质标识识别更多母带 / 高清 / 环绕 / DSD / MQA 等格式，并移除未发布的音量均衡实验。\n\n### 界面\n- 播放页、歌单卡片、插件页与设置页视觉统一优化，升级封面取色与自由渐变背景。"
+    "minVersionCode": 7,
+    "killSwitch": false,
+    "message": "光点音乐 0.2.3 已发布",
+    "downloadUrl": "https://github.com/muzili26/guangdian-releases/releases/download/v0.2.3/guangdian-0.2.3-arm64.apk",
+    "mirrorDownloadUrl": "https://gh-proxy.com/https://github.com/muzili26/guangdian-releases/releases/download/v0.2.3/guangdian-0.2.3-arm64.apk",
+    "latestVersionCode": 8,
+    "latestVersionName": "0.2.3",
+    "changelog": "### 频谱与播放\n- 播放页频谱新增「背景渐变」样式：设置里可选关闭 / 底部条形 / 背景渐变，背景色团随低、中、高频变化亮度和光晕。\n- 实时频谱采集改为原生开关：设置打开创意播放器或播放页频谱任意一个即持续采集，两者都关时音频回调跳过复制；暂停时不再轮询进度。\n- 修复酷我等信息流歌单封面不显示：补全插件封面字段别名，兼容旧图床协议并在网络配置中定向放行。\n- 修复部分网盘直链播放请求头串用上一首 UA 的问题；PCM 频谱兜底支持本地 content:// 并限制 96MB 输出。\n\n### 曲库与数据\n- 播放历史改为独立存储并硬限制最多 200 首，读取与恢复备份时自动去重裁剪；播放历史歌单改为由历史实时派生。\n- 导入歌单迁移到独立 DataStore，收藏/历史写入不再重写大歌单；补全列表稳定 key 减少重组。\n- 备份不再包含网盘/网易云 Cookie，旧备份中的 Cookie 字段会被忽略；禁用系统自动备份。\n\n### 安全与稳定\n- 播放器内置 Mozilla CA 证书并恢复 libmpv HTTPS 校验，PCM 频谱兜底同样启用 TLS 校验。\n- 明文 HTTP 仅定向放行酷狗旧接口与酷我旧图床，其余域名强制 HTTPS；夸克缺歌手多同名候选时不再猜测匹配。\n- 策略源改为并行请求，手动检查更新更快；界面文字颜色与字重统一，歌曲列表副标题 12sp。"
 }
