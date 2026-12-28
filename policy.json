@@ -1,10 +1,10 @@
 {
     "minVersionCode": 7,
     "killSwitch": false,
-    "message": "光点音乐 0.2.4 已发布",
-    "downloadUrl": "https://github.com/muzili26/guangdian-releases/releases/download/v0.2.4/guangdian-0.2.4-arm64.apk",
-    "mirrorDownloadUrl": "https://gh-proxy.com/https://github.com/muzili26/guangdian-releases/releases/download/v0.2.4/guangdian-0.2.4-arm64.apk",
-    "latestVersionCode": 9,
-    "latestVersionName": "0.2.4",
-    "changelog": "### 浅色主题\n- 新增浅色主题并在设置中可切换，整体参考苹果音乐分组配色：分组灰底、白卡片、灰阶文字，主色为 `#08BD4C`，绿色按钮使用白色文字和图标。\n- 播放器界面固定深色不随主题变化，包括歌词、队列、播控、频谱、定时关闭弹层和创意播放器；打开播放器时系统栏图标保持浅色。\n- 浅色主题的底部导航和迷你播放条改为 40% 白色玻璃层；投影改为原生 `BlurMaskFilter` 自绘模糊阴影。\n- 歌单与榜单背景取色在浅色主题下提亮增艳；修复浅色下歌单删除按钮对比度，以及歌单折叠后标题与副标题被搜索框遮挡。\n- 迷你播放条进度条改为从左到右由淡到亮的渐变，并去掉整条背景轨道。\n\n### 设置页与弹窗\n- 重新设计设置页：互斥选项改为整行等宽胶囊选项卡，无选择动画；跳转行改为右侧值文字 + 箭头。\n- 清理类按钮统一为固定 `100dp` 宽度；解析插件页的导入、订阅、更新与移除按钮统一为整行等宽按钮，两个一行平分宽度。\n- 弹窗统一为单列整行按钮，宽度一致，减少凌乱的多列胶囊按钮。\n\n### 音源与插件\n- 修复 MusicFree 与内置音源的歌手、专辑字段缺失：兼容字段别名、对象/数组形式和 `extra` 兜底。\n- 酷我榜单缺失封面改为列表展示后按批用插件信息补齐，封面逐步出现。\n- 补全音源插件明文接口与媒体 CDN 白名单，修复酷狗音源歌单不显示，并覆盖 QQ、酷我、网易云、汽水等来源的明文地址。"
+    "message": "光点音乐 0.2.3 已发布",
+    "downloadUrl": "https://github.com/muzili26/guangdian-releases/releases/download/v0.2.3/guangdian-0.2.3-arm64.apk",
+    "mirrorDownloadUrl": "https://gh-proxy.com/https://github.com/muzili26/guangdian-releases/releases/download/v0.2.3/guangdian-0.2.3-arm64.apk",
+    "latestVersionCode": 8,
+    "latestVersionName": "0.2.3",
+    "changelog": "### 频谱与播放\n- 播放页频谱新增「背景渐变」样式：设置里可选关闭 / 底部条形 / 背景渐变，背景色团随低、中、高频变化亮度和光晕。\n- 实时频谱采集改为原生开关：设置打开创意播放器或播放页频谱任意一个即持续采集，两者都关时音频回调跳过复制；暂停时不再轮询进度。\n- 修复酷我等信息流歌单封面不显示：补全插件封面字段别名，兼容旧图床协议并在网络配置中定向放行。\n- 修复部分网盘直链播放请求头串用上一首 UA 的问题；PCM 频谱兜底支持本地 content:// 并限制 96MB 输出。\n\n### 曲库与数据\n- 播放历史改为独立存储并硬限制最多 200 首，读取与恢复备份时自动去重裁剪；播放历史歌单改为由历史实时派生。\n- 导入歌单迁移到独立 DataStore，收藏/历史写入不再重写大歌单；补全列表稳定 key 减少重组。\n- 备份不再包含网盘/网易云 Cookie，旧备份中的 Cookie 字段会被忽略；禁用系统自动备份。\n\n### 安全与稳定\n- 播放器内置 Mozilla CA 证书并恢复 libmpv HTTPS 校验，PCM 频谱兜底同样启用 TLS 校验。\n- 明文 HTTP 仅定向放行酷狗旧接口与酷我旧图床，其余域名强制 HTTPS；夸克缺歌手多同名候选时不再猜测匹配。\n- 策略源改为并行请求，手动检查更新更快；界面文字颜色与字重统一，歌曲列表副标题 12sp。"
 }
